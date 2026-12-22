@@ -36,7 +36,7 @@
     <p>آخر تحديث: 21 ديسمبر 2026. توضح هذه الصفحة ما يحدث لبياناتك عند لعب Drift King.</p>
 
     <h2>١. نظرة عامة</h2>
-    <p>Drift King لعبة سباق سيارات ثلاثية الأبعاد. تعمل هذه النسخة (1.45.3) دون اتصال بالإنترنت، ولا تحتاج اللعبة إلى اتصال إلا عند اختيار اللعب عبر الإنترنت مع صديقك.</p>
+    <p>Drift King لعبة سباق سيارات ثلاثية الأبعاد. تعمل هذه النسخة دون اتصال بالإنترنت، ولا تحتاج اللعبة إلى اتصال إلا عند اختيار اللعب عبر الإنترنت مع صديقك.</p>
 
     <h2>٢. بيانات تُحفظ على جهازك</h2>
     <p>تحفظ اللعبة تقدمك وإعداداتك على هاتفك نفسه، باستخدام التخزين المحلي (localStorage) داخل التطبيق. ولا تُرسل هذه البيانات إلى أي خادم.</p>
@@ -49,8 +49,8 @@
     <p>لا تتضمن اللعبة تسجيل دخول ولا حسابًا، ولا تطلب منك اسمك أو بريدك الإلكتروني أو رقم هاتفك أو موقعك. ولا تجمع أي بيانات شخصية أو ترسلها.</p>
 
     <h2>٤. اللعب عبر الإنترنت (PeerJS)</h2>
-    <p>عند اللعب عبر الإنترنت مع صديقك، تستخدم اللعبة خدمة PeerJS لربط الجهازين ببعضهما. ويتم الاتصال مباشرة بين اللاعبين، ولا يوجد أي خادم لنا يمر عليه اللعب أو يخزن أي شيء.</p>
-    <p>قد تطلع خدمة PeerJS على البيانات التقنية اللازمة لفتح الاتصال، مثل عنوان <bdi>IP</bdi> الخاص بك ومعرّف الجلسة. وقد يرى اللاعب الآخر في السباق نفسه عنوان <bdi>IP</bdi> الخاص بك، لأن الاتصال مباشر بينكما. واللعبة نفسها لا تأخذ منك ولا من اللاعب الآخر أي بيانات شخصية.</p>
+    <p>عند اللعب عبر الإنترنت مع صديقك، تنشئ اللعبة كود غرفة (room code) وتشاركه مع صديقك، ويُستخدم هذا الكود لربط الجهازين ببعضهما. ويجري ربط الجهازين عبر خدمة PeerJS، أي عبر السيرفر العام لخدمة PeerJS، وهي خدمة خارجية لا نملكها ولا نتحكم فيها. أما اللعب نفسه فيجري مباشرة بين اللاعبين، ولا يوجد أي خادم لنا يمر عليه اللعب أو يخزن أي شيء.</p>
+    <p>قد يطّلع السيرفر العام لخدمة PeerJS على البيانات التقنية اللازمة لفتح الاتصال، مثل عنوان <bdi>IP</bdi> الخاص بك ومعرّف الجلسة. وبما أن الاتصال مباشر بين اللاعبين، فإن اللعب عبر الإنترنت يكشف عنوان <bdi>IP</bdi> الخاص بك للاعب الآخر في السباق نفسه. واللعبة نفسها لا تأخذ منك ولا من اللاعب الآخر أي بيانات شخصية.</p>
 
     <h2>٥. الأذونات التي يطلبها التطبيق</h2>
     <p>الأذونات التي يطلبها التطبيق هي:</p>
@@ -78,7 +78,7 @@
     <p>This page explains what happens to your data when you play Drift King.</p>
 
     <h2>1. Overview</h2>
-    <p>Drift King is a 3D car racing game. This version (1.45.3) runs offline; the game needs an internet connection only when you choose to race online with a friend.</p>
+    <p>Drift King is a 3D car racing game. This version runs offline; the game needs an internet connection only when you choose to race online with a friend.</p>
 
     <h2>2. Data stored on your device</h2>
     <p>The game saves your progress and settings on your own phone, using local storage (localStorage) inside the app. None of it is sent to a server.</p>
@@ -91,8 +91,8 @@
     <p>There is no sign-in and no account. The game does not ask for your name, email address, phone number or location. It does not collect or send personal data.</p>
 
     <h2>4. Online play (PeerJS)</h2>
-    <p>When you race online with a friend, the game uses the free PeerJS service to connect the two phones. The connection is made directly between the players, and we run no server that carries the race or stores anything.</p>
-    <p>PeerJS may see the technical data it needs to open the connection, such as your IP address and a session identifier. The other player in the same race may see your IP address, because the connection is direct between you. The game itself does not take personal data from you or from the other player.</p>
+    <p>When you race online with a friend, the game creates a room code that you share with your friend, and that code connects the two phones. The two phones are connected through PeerJS, meaning PeerJS's public server, a third-party service we do not own or control. The race itself runs directly between the players, and we run no server that carries the race or stores anything.</p>
+    <p>The PeerJS public server may see the technical data it needs to open the connection, such as your IP address and a session identifier. Because the connection is direct between the players, playing online reveals your IP address to the other player in the same race. The game itself does not take personal data from you or from the other player.</p>
 
     <h2>5. Permissions the app asks for</h2>
     <p>The app asks for these permissions:</p>
